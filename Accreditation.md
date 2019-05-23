@@ -1,0 +1,2 @@
+- have a way to give an indication of where you’re at skills-wise so 
+  - potential collaborators on open source projects 
